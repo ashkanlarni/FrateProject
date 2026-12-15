@@ -11,5 +11,10 @@ web-build/
 web-report/
 /.env
 
+# Rebuild
+client/.gradle/
+client/**/build/
+client/local.properties
+
 # macOS
 .DS_Store
